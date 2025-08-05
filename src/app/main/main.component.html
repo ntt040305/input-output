@@ -1,0 +1,50 @@
+<!--<body>-->
+<!--<div class="middle">-->
+<!--  <div class="tren">-->
+<!--    <p>Products</p>-->
+
+<!--  </div>-->
+<!--  <div class="duoi">-->
+<!--    <div class="left">-->
+<!--      <p>Filter:</p>-->
+<!--      <select class="price">cost-->
+<!--        <datalist class="gia">Gia</datalist>-->
+<!--        <option value="gia1">Price</option>-->
+<!--      </select>-->
+<!--      <select class="hang-ton">-->
+<!--        <datalist class="so-luong">sl</datalist>-->
+<!--        <option value="availability">Availability</option>-->
+<!--      </select>-->
+<!--    </div>-->
+<!--    <div class="right">-->
+<!--      <p>Sort by:</p>-->
+<!--      <select class="loc">-->
+<!--        <datalist class="chon-loc">Chọn loại</datalist>-->
+<!--        <option value="chon-loai">Alphabetically, A-Z</option>-->
+<!--      </select>-->
+<!--      <p>3475 products</p>-->
+
+<!--    </div>-->
+<!--  </div>-->
+
+<!--</div>-->
+
+
+<!--<div class="trung-bay">-->
+<!--  <div class="hang-mot">-->
+    <div class="sp-mot">
+      <div class="sp-mot-tren">
+        <img class="ao-mot" src="{{itemInCard.image}}"/>
+        <p>{{itemInCard.title}}</p>
+      </div>
+      <div class="sp-mot-duoi">
+        <button class="nut-mua" matFab extended (click)="addToCart(itemInCard)">
+          <mat-icon>favorite</mat-icon>
+          <mat-icon></mat-icon>
+        </button>
+        <p class="sp-mot-brand">{{itemInCard.description}}</p>
+        <p class="sp-mot-gia">{{itemInCard.price}}</p>
+
+      </div>
+    </div>
+
