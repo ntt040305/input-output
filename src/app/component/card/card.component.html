@@ -1,0 +1,18 @@
+<!--<div class="bao">-->
+    <mat-icon></mat-icon>
+    <div class="sp-mot" (click)="navigateToDetail(product.id)">
+      <div class="sp-mot-tren">
+        <img class="ao-mot" attr.src="{{product.image}}">
+        <p>{{product.id}}</p>
+        <p>{{product.title}}</p>
+      </div>
+      <div class="sp-mot-duoi">
+        <button class="nut-mua" matFab extended (click)="$event.stopPropagation();addToCart(product.id)">
+
+          <mat-icon>favorite</mat-icon>
+        </button>
+        <p class="sp-mot-brand">{{product.description}}</p>
+        <p class="sp-mot-gia">{{product.price}}</p>
+      </div>
+    </div>
+<!--</div>-->

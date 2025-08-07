@@ -1,0 +1,56 @@
+<div class="middle">-->
+    <div class="tren">
+      <p class="sp">Products</p>
+
+    </div>
+    <div class="duoi">
+      <div class="left">
+        <p>Filter:</p>
+        <select class="price">cost
+          <datalist class="gia">Gia</datalist>
+          <option value="gia1">Price</option>
+        </select>
+        <select class="hang-ton">
+          <datalist class="so-luong">sl</datalist>
+          <option value="availability">Availability</option>
+        </select>
+      </div>
+      <div class="right">
+        <p>Sort by:</p>
+        <select class="loc">
+          <datalist class="chon-loc">Chọn loại</datalist>
+          <option value="chon-loai">Alphabetically, A-Z</option>
+        </select>
+        <p>3475 products</p>
+
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+<div class="bao">
+@for (item of productList; track item.id) {
+  <app-card [product]="item"></app-card>
+
+<!--  <mat-icon></mat-icon>-->
+<!--  <div class="sp-mot" >-->
+<!--    <div class="sp-mot-tren">-->
+<!--      <img class="ao-mot" attr.src="{{item.image}}">-->
+<!--      <p>{{item.id}}</p>-->
+<!--      <p>{{item.title}}</p>-->
+<!--    </div>-->
+<!--    <div class="sp-mot-duoi">-->
+<!--      <button class="nut-mua" matFab extended>-->
+<!--        <mat-icon>favorite</mat-icon>-->
+<!--      </button>-->
+<!--      <p class="sp-mot-brand">{{item.description}}</p>-->
+<!--      <p class="sp-mot-gia">{{item.price}}</p>-->
+<!--    </div>-->
+<!--  </div>-->
+}
+
+</div>
+

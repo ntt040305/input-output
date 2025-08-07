@@ -1,0 +1,53 @@
+<div class="detail-container">
+
+  <!-- Product Details -->
+  <div class="product-detail">
+    <!-- Images -->
+    <div class="product-images">
+      <img src="{{productDetail.image}}"
+           class="main-image">
+    </div>
+
+    <!-- Info -->
+    <div class="product-info">
+      <h1>{{productDetail.title}}</h1>
+      <p class="sku">{{productDetail.description}}</p>
+      <p class="price">{{productDetail.price}}</p>
+
+      <!-- Options -->
+      <div class="actions_wrraper">
+        <!-- Quantity -->
+        <div class="quantity-section">
+          <button>-</button>
+          <input type="text" class="quantity-input" value="1">
+          <button>+</button>
+        </div>
+
+        <!-- Actions -->
+        <div class="actions">
+          <button class="add-to-cart" (click)="product && addToCart(product.id)">Add to Cart</button>
+          <button class="buy-now">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="gap">
+      <button class="size">US 8.5</button>
+      <button class="size ">US 9</button>
+      <button class="size ">US 9.5</button>
+      <button class="size ">US 10</button>
+      <button class="size">US 10.5</button>
+      <button class="size">US 11</button>
+    </div>
+
+
+  <!-- Additional Info (Free Shipping, Support, Warranty, Delivery) -->
+      <div class="additional-info">
+        <p><strong>Free Shipping on Orders Over $50</strong></p>
+        <p><strong>24/7 Customer Support:</strong> +1-800-123-4567</p>
+        <p><strong>1-Year Manufacturer Warranty</strong></p>
+        <p><strong>Delivery:</strong> 3 - 5 Business Days</p>
+      </div>
+
+    </div>
+  </div>
+</div>

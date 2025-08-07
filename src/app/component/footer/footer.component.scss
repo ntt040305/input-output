@@ -1,0 +1,154 @@
+.bottom{
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bottom-tren{
+  margin-top: 50px;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  font-family:"Roboto", sans-serif ;
+}
+.hang1{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.hang2{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+}
+.hang3{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+}
+.hang4{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.fb{
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  border: transparent;
+
+}
+.logo-fb{
+  width: 26px;
+  height: 26px;
+  border-radius: 100%;
+}
+.ig{
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  border: transparent;
+}
+.logo-ig{
+  width: 26px;
+  height: 26px;
+  border-radius: 100%;
+}
+.yt{
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  border: transparent;
+}
+.logo-yt{
+  width: 26px;
+  height: 26px;
+}
+.tiktok{
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  border: transparent;
+}
+.logo-tt{
+  width: 26px;
+  height: 26px;
+  border-radius: 100%;
+}
+.bottom-duoi{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  //padding-left: 60px;
+  font-family: "Roboto", sans-serif;
+  border-top: 1px;
+  margin-top: 50px;
+}
+.link-et{
+  text-decoration: none;
+  color: black;
+}
+.lien-he{
+  text-decoration: none;
+  color: black;
+}
+.lien-he:hover{
+  text-decoration: underline;
+}
+.gioi-thieu{
+  text-decoration: none;
+  color: black;
+}
+.gioi-thieu:hover{
+  text-decoration: underline;
+}
+.services{
+  text-decoration: none;
+  color: black;
+}
+.services:hover{
+  text-decoration: underline;
+}
+.hotline:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+.gop-y:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+.email:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+.adr{
+  text-decoration: none;
+  color: black;
+}
+.adr:hover{
+  text-decoration: underline;
+}
+.hkd:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+.mst:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}

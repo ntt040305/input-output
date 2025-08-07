@@ -1,0 +1,27 @@
+<div class="dong-goi">
+@for (itemCart of this.productService.cartList; track itemCart.id){
+
+    <section class="cart">
+      <div class="cart-item">
+        <img src="{{itemCart.image}}" class="image">
+        <p class="id">{{itemCart.id}}</p>
+        <div class="ss">
+        <p class="title">{{itemCart.title}}<span class="span">{{itemCart.description}}</span></p>
+        <p class="price">{{itemCart.price}}</p>
+        </div>
+        <div class="shipping">
+          <p class="title">Quantity</p>
+          <p class="currency">{{itemCart.quantity}}</p>
+        </div>
+      </div>
+    </section>
+    }
+    </div>
+<div class="total">
+  <p >Total:</p>
+  <p class="price">{{productService.getTongTien()}}VND</p>
+</div>
+
+
+
+
